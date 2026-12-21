@@ -1,0 +1,19 @@
+# Python environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node dependencies (frontend/dist IS tracked so Windows Download-ZIP works without Node.js)
+node_modules/
+frontend/node_modules/
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+*.log
+*.local
+.vscode/
+.idea/

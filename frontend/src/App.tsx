@@ -256,9 +256,9 @@ export function App() {
       <footer className="app-footer">
         <div className="footer-inner">
           <span>
-            Representative Cat® genset ratings for engineering study &amp; portfolio simulation — verify final tenders against official SpecSizer datasheets.
+            Representative Cat® genset ratings for engineering study — verify final designs against official SpecSizer datasheets.
           </span>
-          <span className="mono">FastAPI + React + pytest · 0 Interlock Violations Verified</span>
+          <span className="mono">FastAPI + React + pytest</span>
         </div>
       </footer>
     </div>

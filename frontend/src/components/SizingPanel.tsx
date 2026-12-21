@@ -393,15 +393,15 @@ export const SizingPanel: React.FC<SizingPanelProps> = ({
                   <thead>
                     <tr>
                       <th style={{ minWidth: 165 }}>Load Description</th>
-                      <th>Type</th>
-                      <th className="num" style={{ width: 72 }}>kW</th>
-                      <th className="num" style={{ width: 54 }}>Qty</th>
-                      <th className="num" style={{ width: 64 }}>PF</th>
-                      <th style={{ minWidth: 128 }}>Starter</th>
-                      <th className="num" style={{ width: 60 }}>Div.</th>
-                      <th className="num">Run kVA</th>
-                      <th className="num">Start kVA</th>
-                      <th style={{ width: 34 }}></th>
+                      <th style={{ minWidth: 112 }}>Type</th>
+                      <th className="num" style={{ minWidth: 68 }}>kW</th>
+                      <th className="num" style={{ minWidth: 52 }}>Qty</th>
+                      <th className="num" style={{ minWidth: 66 }}>PF</th>
+                      <th style={{ minWidth: 132 }}>Starter</th>
+                      <th className="num" style={{ minWidth: 62 }}>Div.</th>
+                      <th className="num" style={{ minWidth: 66 }}>Run kVA</th>
+                      <th className="num" style={{ minWidth: 66 }}>Start kVA</th>
+                      <th style={{ width: 32 }}></th>
                     </tr>
                   </thead>
                   <tbody>

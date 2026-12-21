@@ -1,0 +1,6 @@
+preset_id,site_name,altitude_m,ambient_temp_c,duty,running_kw,running_kvar,running_kva,system_pf,derating_factor,derating_loss_pct,recommended_dg,iso_kva,site_derated_kva,loading_pct,start_dip_pct,cable,cable_vdrop_pct,dg_breaker,apfc_kvar
+noida_auto,Noida Precision Auto-Parts Plant,220.0,42.0,PRP,339.14,199.04,393.23,0.862,0.949,5.1,Cat® DE680E0,625.0,593.1,66.3,12.68,3R × 3.5C × 240 sq.mm Al XLPE Armoured,1.0,1000A ACB 25kA,87.6
+leh_high_alt,Leh High-Altitude Telecom & Cold Storage,3500.0,22.0,PRP,226.53,105.6,249.94,0.906,0.75,25.0,Cat® DE550E0,500.0,375.0,66.7,5.38,2R × 3.5C × 185 sq.mm Cu XLPE Armoured,0.97,800A ACB 25kA,31.1
+shimla_hospital,Shimla Multi-Specialty Hospital,2200.0,28.0,ESP,307.3,149.95,341.93,0.899,0.8721,12.79,Cat® DE550E0,550.0,479.7,71.3,5.91,2R × 3.5C × 240 sq.mm Cu XLPE Armoured,0.74,1000A ACB 25kA,60.3
+baddi_pharma,Baddi Cleanroom Pharma Facility,430.0,40.0,PRP,476.27,239.56,533.12,0.893,1.0,0.0,Cat® C27 DITA,750.0,750.0,71.1,13.53,3R × 3.5C × 400 sq.mm Al XLPE Armoured,1.19,1250A ACB 25kA,83.0
+guwahati_mill,Guwahati Agro & Rice Mill,55.0,36.0,PRP,205.66,150.41,254.79,0.807,0.967,3.3,Cat® DE450E0,400.0,386.8,65.9,15.52,2R × 3.5C × 240 sq.mm Al XLPE Armoured,1.08,630A MCCB 25kA,82.8

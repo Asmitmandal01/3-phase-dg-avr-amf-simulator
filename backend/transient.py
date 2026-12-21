@@ -143,7 +143,8 @@ def run_transient_simulation(req: TransientRequest) -> TransientResponse:
     v_init = 1.0
     i_q0 = q0 / v_init
     eq_p0 = v_init + 0.055 * xd_p * p0 + xd_p * i_q0
-    e_fd0 = eq_p0 + (x_d - xd_p) * i_q0
+    # Flux equation uses incremental (i_q - i_q0), so steady-state equilibrium requires e_fd0 = eq_p0.
+    e_fd0 = eq_p0
 
     # State: [omega, eq_p, e_fd, p_m, x_gov_i, x_avr_i, v_filt, w_filt]
     omega = 1.0

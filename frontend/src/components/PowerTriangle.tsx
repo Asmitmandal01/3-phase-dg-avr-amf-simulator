@@ -50,8 +50,8 @@ export const PowerTriangle: React.FC<PowerTriangleProps> = ({
   const hypLen = Math.hypot(px - originX, originY - qy) || 1;
   const normX = -(originY - qy) / hypLen;
   const normY = -(px - originX) / hypLen;
-  const sLabelX = midX + normX * 14;
-  const sLabelY = Math.max(18, midY + normY * 14);
+  const sLabelX = midX + normX * 26;
+  const sLabelY = Math.max(16, midY + normY * 22);
 
   return (
     <svg

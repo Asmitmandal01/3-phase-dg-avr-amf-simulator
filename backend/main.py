@@ -28,7 +28,7 @@ from .transient import run_transient_simulation
 app = FastAPI(
     title="3-Phase DG Sizing, AVR & AMF Switchgear Simulator",
     version="1.0.0",
-    description="Industrial power systems simulator targeting Cat® gensets, ISO 8528 sizing/transients, and IEC AMF interlock verification.",
+    description="3-phase diesel generator sizing, ISO 8528-1/8528-5 transient dynamics, and AMF switchgear interlock simulator.",
 )
 
 app.add_middleware(

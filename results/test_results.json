@@ -1,0 +1,334 @@
+{
+  "sizing_presets": [
+    {
+      "preset_id": "noida_auto",
+      "site_name": "Noida Precision Auto-Parts Plant",
+      "altitude_m": 220.0,
+      "ambient_temp_c": 42.0,
+      "duty": "PRP",
+      "running_kw": 339.14,
+      "running_kvar": 199.04,
+      "running_kva": 393.23,
+      "system_pf": 0.862,
+      "derating_factor": 0.949,
+      "derating_loss_pct": 5.1,
+      "recommended_dg": "Cat\u00ae DE680E0",
+      "iso_kva": 625.0,
+      "site_derated_kva": 593.1,
+      "loading_pct": 66.3,
+      "start_dip_pct": 12.68,
+      "cable": "3R \u00d7 3.5C \u00d7 240 sq.mm Al XLPE Armoured",
+      "cable_vdrop_pct": 1.0,
+      "dg_breaker": "1000A ACB 25kA",
+      "apfc_kvar": 87.6
+    },
+    {
+      "preset_id": "leh_high_alt",
+      "site_name": "Leh High-Altitude Telecom & Cold Storage",
+      "altitude_m": 3500.0,
+      "ambient_temp_c": 22.0,
+      "duty": "PRP",
+      "running_kw": 226.53,
+      "running_kvar": 105.6,
+      "running_kva": 249.94,
+      "system_pf": 0.906,
+      "derating_factor": 0.75,
+      "derating_loss_pct": 25.0,
+      "recommended_dg": "Cat\u00ae DE550E0",
+      "iso_kva": 500.0,
+      "site_derated_kva": 375.0,
+      "loading_pct": 66.7,
+      "start_dip_pct": 5.38,
+      "cable": "2R \u00d7 3.5C \u00d7 185 sq.mm Cu XLPE Armoured",
+      "cable_vdrop_pct": 0.97,
+      "dg_breaker": "800A ACB 25kA",
+      "apfc_kvar": 31.1
+    },
+    {
+      "preset_id": "shimla_hospital",
+      "site_name": "Shimla Multi-Specialty Hospital",
+      "altitude_m": 2200.0,
+      "ambient_temp_c": 28.0,
+      "duty": "ESP",
+      "running_kw": 307.3,
+      "running_kvar": 149.95,
+      "running_kva": 341.93,
+      "system_pf": 0.899,
+      "derating_factor": 0.8721,
+      "derating_loss_pct": 12.79,
+      "recommended_dg": "Cat\u00ae DE550E0",
+      "iso_kva": 550.0,
+      "site_derated_kva": 479.7,
+      "loading_pct": 71.3,
+      "start_dip_pct": 5.91,
+      "cable": "2R \u00d7 3.5C \u00d7 240 sq.mm Cu XLPE Armoured",
+      "cable_vdrop_pct": 0.74,
+      "dg_breaker": "1000A ACB 25kA",
+      "apfc_kvar": 60.3
+    },
+    {
+      "preset_id": "baddi_pharma",
+      "site_name": "Baddi Cleanroom Pharma Facility",
+      "altitude_m": 430.0,
+      "ambient_temp_c": 40.0,
+      "duty": "PRP",
+      "running_kw": 476.27,
+      "running_kvar": 239.56,
+      "running_kva": 533.12,
+      "system_pf": 0.893,
+      "derating_factor": 1.0,
+      "derating_loss_pct": 0.0,
+      "recommended_dg": "Cat\u00ae C27 DITA",
+      "iso_kva": 750.0,
+      "site_derated_kva": 750.0,
+      "loading_pct": 71.1,
+      "start_dip_pct": 13.53,
+      "cable": "3R \u00d7 3.5C \u00d7 400 sq.mm Al XLPE Armoured",
+      "cable_vdrop_pct": 1.19,
+      "dg_breaker": "1250A ACB 25kA",
+      "apfc_kvar": 83.0
+    },
+    {
+      "preset_id": "guwahati_mill",
+      "site_name": "Guwahati Agro & Rice Mill",
+      "altitude_m": 55.0,
+      "ambient_temp_c": 36.0,
+      "duty": "PRP",
+      "running_kw": 205.66,
+      "running_kvar": 150.41,
+      "running_kva": 254.79,
+      "system_pf": 0.807,
+      "derating_factor": 0.967,
+      "derating_loss_pct": 3.3,
+      "recommended_dg": "Cat\u00ae DE450E0",
+      "iso_kva": 400.0,
+      "site_derated_kva": 386.8,
+      "loading_pct": 65.9,
+      "start_dip_pct": 15.52,
+      "cable": "2R \u00d7 3.5C \u00d7 240 sq.mm Al XLPE Armoured",
+      "cable_vdrop_pct": 1.08,
+      "dg_breaker": "630A MCCB 25kA",
+      "apfc_kvar": 82.8
+    }
+  ],
+  "transient_metrics": {
+    "standard_step": {
+      "min_freq_hz": 48.046,
+      "max_freq_hz": 50.0,
+      "freq_dip_pct": 3.91,
+      "freq_overshoot_pct": 0.0,
+      "freq_recovery_time_s": 2.74,
+      "steady_state_freq_offset_hz": -0.004,
+      "min_volt_pu": 0.9187,
+      "max_volt_pu": 1.0,
+      "min_volt_v": 381.3,
+      "max_volt_v": 415.0,
+      "volt_dip_pct": 8.13,
+      "volt_swell_pct": 0.0,
+      "volt_recovery_time_s": 0.16,
+      "steady_state_volt_offset_pct": 0.0,
+      "g2_pass": true,
+      "g3_pass": true,
+      "iso_notes": [
+        "Meets stringent ISO 8528-5 Class G3 envelope (telecom, UPS & precision industrial plants)."
+      ]
+    },
+    "soft_pid_step": {
+      "min_freq_hz": 46.189,
+      "max_freq_hz": 50.0,
+      "freq_dip_pct": 7.62,
+      "freq_overshoot_pct": 0.0,
+      "freq_recovery_time_s": 9.32,
+      "steady_state_freq_offset_hz": -0.236,
+      "min_volt_pu": 0.9082,
+      "max_volt_pu": 1.0,
+      "min_volt_v": 376.9,
+      "max_volt_v": 415.0,
+      "volt_dip_pct": 9.18,
+      "volt_swell_pct": 0.0,
+      "volt_recovery_time_s": 2.42,
+      "steady_state_volt_offset_pct": -0.01,
+      "g2_pass": false,
+      "g3_pass": false,
+      "iso_notes": [
+        "Frequency recovery (9.32 s) exceeds G2 limit (5.0 s); increase Governor Kp/Ki."
+      ]
+    },
+    "fast_pid_step": {
+      "min_freq_hz": 48.692,
+      "max_freq_hz": 50.0,
+      "freq_dip_pct": 2.62,
+      "freq_overshoot_pct": 0.0,
+      "freq_recovery_time_s": 1.24,
+      "steady_state_freq_offset_hz": -0.001,
+      "min_volt_pu": 0.9188,
+      "max_volt_pu": 1.0,
+      "min_volt_v": 381.3,
+      "max_volt_v": 415.0,
+      "volt_dip_pct": 8.12,
+      "volt_swell_pct": 0.0,
+      "volt_recovery_time_s": 0.12,
+      "steady_state_volt_offset_pct": 0.0,
+      "g2_pass": true,
+      "g3_pass": true,
+      "iso_notes": [
+        "Meets stringent ISO 8528-5 Class G3 envelope (telecom, UPS & precision industrial plants)."
+      ]
+    },
+    "droop_4pct": {
+      "min_freq_hz": 47.835,
+      "max_freq_hz": 50.0,
+      "freq_dip_pct": 4.33,
+      "freq_overshoot_pct": 0.0,
+      "freq_recovery_time_s": 12.0,
+      "steady_state_freq_offset_hz": -0.668,
+      "min_volt_pu": 0.9187,
+      "max_volt_pu": 1.0,
+      "min_volt_v": 381.3,
+      "max_volt_v": 415.0,
+      "volt_dip_pct": 8.13,
+      "volt_swell_pct": 0.0,
+      "volt_recovery_time_s": 0.16,
+      "steady_state_volt_offset_pct": 0.0,
+      "g2_pass": false,
+      "g3_pass": false,
+      "iso_notes": [
+        "Frequency recovery (12.00 s) exceeds G2 limit (5.0 s); increase Governor Kp/Ki."
+      ]
+    },
+    "leh_3500m": {
+      "min_freq_hz": 47.821,
+      "max_freq_hz": 50.0,
+      "freq_dip_pct": 4.36,
+      "freq_overshoot_pct": 0.0,
+      "freq_recovery_time_s": 2.62,
+      "steady_state_freq_offset_hz": -0.003,
+      "min_volt_pu": 0.9187,
+      "max_volt_pu": 1.0,
+      "min_volt_v": 381.3,
+      "max_volt_v": 415.0,
+      "volt_dip_pct": 8.13,
+      "volt_swell_pct": 0.0,
+      "volt_recovery_time_s": 0.16,
+      "steady_state_volt_offset_pct": 0.0,
+      "g2_pass": true,
+      "g3_pass": true,
+      "iso_notes": [
+        "Meets stringent ISO 8528-5 Class G3 envelope (telecom, UPS & precision industrial plants)."
+      ]
+    },
+    "load_rejection": {
+      "min_freq_hz": 50.0,
+      "max_freq_hz": 53.794,
+      "freq_dip_pct": 0.0,
+      "freq_overshoot_pct": 7.59,
+      "freq_recovery_time_s": 3.92,
+      "steady_state_freq_offset_hz": 0.019,
+      "min_volt_pu": 1.0,
+      "max_volt_pu": 1.1504,
+      "min_volt_v": 415.0,
+      "max_volt_v": 477.4,
+      "volt_dip_pct": 0.0,
+      "volt_swell_pct": 15.04,
+      "volt_recovery_time_s": 1.0,
+      "steady_state_volt_offset_pct": 0.0,
+      "g2_pass": true,
+      "g3_pass": false,
+      "iso_notes": [
+        "Meets ISO 8528-5 Class G2 envelope (general industrial manufacturing)."
+      ]
+    }
+  },
+  "amf_summary": {
+    "total_scenarios": 12,
+    "passed_scenarios": 12,
+    "total_interlock_violations": 0,
+    "total_blocked_unsafe_commands": 8,
+    "fs05_events_sample": [
+      {
+        "t_s": 0.5,
+        "severity": "interlock",
+        "event": "INTERLOCK_BLOCK_DUAL_CLOSE",
+        "detail": "[FAULT_INJECT] Simultaneous MAINS + DG close command rejected by mechanical & software interlock.",
+        "state": "MAINS_HEALTHY"
+      },
+      {
+        "t_s": 1.0,
+        "severity": "info",
+        "event": "MAINS_HEALTHY \u2192 MAINS_FAIL_CONFIRM",
+        "detail": "Mains out of window (0 V, 50.0 Hz, phase_ok=True).",
+        "state": "MAINS_FAIL_CONFIRM"
+      },
+      {
+        "t_s": 4.0,
+        "severity": "warn",
+        "event": "MAINS_FAILURE_CONFIRMED",
+        "detail": "Debounce expired; opening MAINS_ACB and starting crank sequence.",
+        "state": "MAINS_FAIL_CONFIRM"
+      },
+      {
+        "t_s": 4.0,
+        "severity": "info",
+        "event": "MAINS_FAIL_CONFIRM \u2192 CRANK_DELAY",
+        "detail": "Initiating DG crank delay.",
+        "state": "CRANK_DELAY"
+      },
+      {
+        "t_s": 6.0,
+        "severity": "info",
+        "event": "DG_CRANK_START",
+        "detail": "Crank attempt 1/3.",
+        "state": "CRANK_DELAY"
+      },
+      {
+        "t_s": 9.0,
+        "severity": "info",
+        "event": "CRANK_DELAY \u2192 DG_WARMUP",
+        "detail": "DG running; warming up and checking V/Hz stability.",
+        "state": "DG_WARMUP"
+      },
+      {
+        "t_s": 13.5,
+        "severity": "interlock",
+        "event": "INTERLOCK_BLOCK_DUAL_CLOSE",
+        "detail": "[FAULT_INJECT] Simultaneous MAINS + DG close command rejected by mechanical & software interlock.",
+        "state": "DG_WARMUP"
+      },
+      {
+        "t_s": 14.0,
+        "severity": "info",
+        "event": "DG_WARMUP \u2192 DEAD_TIME_TO_DG",
+        "detail": "DG warm-up complete; observing Break-Before-Make dead-time.",
+        "state": "DEAD_TIME_TO_DG"
+      },
+      {
+        "t_s": 15.5,
+        "severity": "info",
+        "event": "DG_ACB_CLOSED",
+        "detail": "[FSM] DG breaker closed onto bus.",
+        "state": "DEAD_TIME_TO_DG"
+      },
+      {
+        "t_s": 15.5,
+        "severity": "info",
+        "event": "DEAD_TIME_TO_DG \u2192 TRANSFER_TO_DG",
+        "detail": "Load transferred to DG.",
+        "state": "TRANSFER_TO_DG"
+      },
+      {
+        "t_s": 17.5,
+        "severity": "interlock",
+        "event": "INTERLOCK_BLOCK_DUAL_CLOSE",
+        "detail": "[FAULT_INJECT] Simultaneous MAINS + DG close command rejected by mechanical & software interlock.",
+        "state": "TRANSFER_TO_DG"
+      },
+      {
+        "t_s": 20.0,
+        "severity": "info",
+        "event": "TRANSFER_TO_DG \u2192 MAINS_RESTORE_STABLE",
+        "detail": "Mains detected healthy; starting restoration stability timer.",
+        "state": "MAINS_RESTORE_STABLE"
+      }
+    ]
+  }
+}

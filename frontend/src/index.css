@@ -693,9 +693,20 @@ textarea {
 }
 
 .data-table td {
-  padding: 6px 9px;
+  padding: 6px 6px;
   border-bottom: 1px solid #e9edf2;
   vertical-align: middle;
+}
+
+.data-table .input.compact {
+  padding: 0 4px;
+  text-align: right;
+  font-size: 11.5px;
+}
+
+.data-table input[type='text'].input.compact {
+  text-align: left;
+  padding: 0 6px;
 }
 
 .data-table tbody tr:last-child td {

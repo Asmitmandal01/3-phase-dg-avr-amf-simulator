@@ -1,0 +1,13 @@
+id,name,category,assertions_passed,assertions_total,blocked_unsafe_commands,interlock_violations,final_state,passed
+FS-01,Complete Mains Blackout & Normal Restoration,Normal Cycle,5,5,0,0,MAINS_HEALTHY,True
+FS-02,Momentary Voltage Dip (Brownout Ride-Through),Power Quality,4,4,0,0,MAINS_HEALTHY,True
+FS-03,Single-Phase Loss (Phase B Dropout),Power Quality,3,3,0,0,MAINS_HEALTHY,True
+FS-04,Under-Frequency Drop & Over-Frequency Return,Power Quality,3,3,0,0,MAINS_HEALTHY,True
+FS-05,Simultaneous Dual-Close Command Injection,Interlock Attack,3,3,4,0,MAINS_HEALTHY,True
+FS-06,Operator Manual Override Collision,Interlock Attack,3,3,2,0,MAINS_RESTORE_STABLE,True
+FS-07,Mains Breaker Welded Closed on Transfer to DG,Breaker Fault,4,4,1,0,FAULT_LOCKOUT,True
+FS-08,DG Breaker Welded Closed on Return to Mains,Breaker Fault,4,4,1,0,FAULT_LOCKOUT,True
+FS-09,DG Fail-to-Start (3 Crank Attempts Exhausted),Engine Fault,4,4,0,0,FAULT_LOCKOUT,True
+FS-10,Rapid Mains Chattering / Flickering Grid,Power Quality,4,4,0,0,MAINS_HEALTHY,True
+FS-11,Second Mains Failure During DG Cooldown,Transient Edge,4,4,0,0,MAINS_HEALTHY,True
+FS-12,Critical Engine Fault Under Load + E-Stop,Engine Fault,5,5,0,0,FAULT_LOCKOUT,True

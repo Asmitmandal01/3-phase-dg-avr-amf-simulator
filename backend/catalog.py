@@ -75,7 +75,7 @@ BREAKER_FRAMES_A: list[int] = [
 
 ICU_RATINGS_KA: list[int] = [25, 36, 50, 65, 85, 100]
 
-# Realistic Indian Industrial Site Presets (nod to Gainwell North & East India Cat® footprint)
+# Industrial site presets covering varied altitude and ambient temperature zones in India
 SITE_PRESETS: list[dict[str, Any]] = [
     {
         "id": "noida_auto",
